@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>safae el'hammouaaissi</title>
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#0ea5a4; --glass:rgba(255,255,255,0.04);
+      --radius:14px; --maxw:900px; font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background-color: rgb(15, 59, 80);color:#c3d7eb}
+    .wrap{max-width:var(--maxw);margin:36px auto;padding:24px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:20px;flex:0 0 120px;
+      background:linear-gradient(135deg,var(--accent),#34d399);display:flex;align-items:center;
+      justify-content:center;font-weight:700;font-size:36px;color:#023;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .intro{flex:1}
+    h1{margin:0 0 6px 0;font-size:22px}
+    p.lead{margin:0;color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:var(--radius);padding:18px;margin-top:18px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:8px 12px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.03);
+      cursor:pointer;text-decoration:none;color:inherit;font-size:14px}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .about h2,.projects h2,.contact h2{margin-top:0}
+    .projects .project{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);margin-bottom:12px}
+
+    aside .info{display:flex;flex-direction:column;gap:10px}
+    .info .item{background:rgba(255,255,255,0.02);padding:10px;border-radius:10px}
+
+    footer{text-align:center;color:var(--muted);margin-top:22px;font-size:13px}
+
+    @media (max-width:880px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:row-reverse}
+      .avatar{width:96px;height:96px;border-radius:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="intro">
+        <h1>safae el'hammouaaissi — صفاء الحمو عيسى/stagiaire</h1>
+        
+        <nav style="margin-top:12px">
+          <a class="btn" href="#aboutMe">about Me</a>
+          <a class="btn" href="#myWork">my Works</a>
+          <a class="btn" href="#contact">contact</a>
+          <a class="btn" href="#" onclick="document.getElementById('resume').scrollIntoView();return false;">Curriculum Vitae</a>
+        </nav>
+      </div>
+      <div class="avatar">S.E</div>
+    </header>
+
+    <section id="about" class="card about">
+      <h2>about Me</h2>
+      <p>( je suis Safae El'hammouaaissi ,j'ai 20 ans et j'habite à Salé et je suis de nationalités maroccaine ,je suis né le 27/07/2005 à Ben slimane et j'étudié à la 1er année dans le domaine du dévelopement digital </p>
+      <p style="color:var(--muted);margin-top:8px">compétences: HTML • CSS • python </p>
+    </section>
+
+    <div class="grid">
+      <main>
+        <section id="work" class="card projects">
+          <h2>my Works</h2>
+          <div class="project">
+            <strong>—Projet 1— </strong>
+            <p class="muted" style="margin:6px 0">mon 1er projet</p>
+            <a class="btn" href="#">voir plus</a>
+          </div>
+          <div class="project">
+            <strong>—Projet 2 — </strong>
+            <p class="muted" style="margin:6px 0">mon 2eme projet</p>
+            <a class="btn" href="#">voir plus</a>
+          </div>
+        </section>
+
+        <section id="resume" class="card">
+          <h2>Curriculum Vitaie</h2>
+          <p>
+            Stagiaire motivée organisée a la racherche d'un stage et l'emploi pour développer mes compétences<br>
+            Formation:baccalauréat(seance physique),2eme année en fsr(seance physique:physique de la matier)<br>
+            Langue:Arabe(langue maternelle),Français(niveau moyen),Anglais:(niveau moyen)<br>
+            Compétences:html/css,bases en python,utilisation de l'ordinateur,travail en équipe<br>
+            Centre d'intéret:informatique,internet
+
+          </p>
+          
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Informations rapides</h3>
+          <div class="info">
+            <div class="item">🏠 Salé:Ville</div>
+            <div class="item">✉️ gmail: safaeelhammouaaissi@gmail.com</div>
+            <div class="item">🔗 lien: safaeelhammouaaissi.ma</div>
+          </div>
+        </div>
+
+        <div class="card contact">
+          <h2 id="contact">contact</h2>
+          <p>أرسل رسالة سريعة أو ضع رقم الهاتف.</p>
+          <form onsubmit="alert('تم إرسال النموذج (مثال)');return false;">
+            <label style="display:block;margin-bottom:8px">الاسم<input required style="width:100%;padding:8px;border-radius:8px;margin-top:6px;border:0;background:#07121a;color:inherit"/></label>
+            <label style="display:block;margin-bottom:8px">البريد<input required type="email" style="width:100%;padding:8px;border-radius:8px;margin-top:6px;border:0;background:#07121a;color:inherit"/></label>
+            <label style="display:block;margin-bottom:8px">الرسالة<textarea required style="width:100%;padding:8px;border-radius:8px;margin-top:6px;border:0;background:#07121a;color:inherit" rows="4"></textarea></label>
+            <button class="btn" type="submit">أرسل</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © <span id="year"></span> safae el'hammouaaissi — صفحة شخصية بسيطة • مُصممة بـ HTML/CSS
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
